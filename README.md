@@ -1,0 +1,1 @@
+MR MART is a responsive grocery-shopping landing page built with React.js, JavaScript (ES6+), JSX, HTML5, Tailwind CSS, and Vite. It features product search and category filters, Pune delivery locations, product cards, a shopping cart, and a footer with contact links and a map. Product data is currently local; no backend API is connected.
